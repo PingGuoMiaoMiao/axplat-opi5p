@@ -22,8 +22,14 @@ pub mod config {
 
 mod boot;
 mod dw_apb_uart;
+pub mod gpio_rk3588;
+pub mod i2c_rk3588;
+pub mod spi_rk3588;
+pub mod ssd1306;
+pub mod uart_rk3588;
+pub mod usb_rk3588;
 mod init;
-mod mem;
+pub mod mem;
 #[cfg(feature = "smp")]
 mod mp;
 mod power;

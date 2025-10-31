@@ -49,6 +49,22 @@ mmio-ranges = [
     [0xfeb50000, 0x1000],   # uart8250
     [0xfeba0000, 0x1000],   # uart7
     [0xfec40000, 0x1000],   # gpio3, len=0x100
+    [0xfd880000, 0x1000],   # i2c0
+    [0xfea90000, 0x1000],   # i2c1
+    [0xfeaa0000, 0x1000],   # i2c2
+    [0xfeab0000, 0x1000],   # i2c3 (摄像头传感器)
+    [0xfeac0000, 0x1000],   # i2c4
+    [0xfead0000, 0x1000],   # i2c5
+    [0xfec80000, 0x1000],   # i2c6
+    [0xfec90000, 0x1000],   # i2c7
+    [0xfeca0000, 0x1000],   # i2c8
+    [0xfc000000, 0x400000], # usb3.0 otg0 (DWC3)
+    [0xfc400000, 0x400000], # usb3.0 otg1 (DWC3)
+    [0xfc800000, 0x40000],  # usb2.0 host0 (EHCI)
+    [0xfc840000, 0x40000],  # usb2.0 host1 (OHCI)
+    [0xfc880000, 0x40000],  # usb2.0 host2 (EHCI)
+    [0xfc8c0000, 0x40000],  # usb2.0 host3 (OHCI)
+    [0xfcd00000, 0x400000], # usb3.0 host (DWC3)
     [0xfe600000, 0x20000],  # arm,gic-v3
     [0xfe680000, 0x100000], # arm,gic-v3
     [0xfe180000, 0x10000],  # rockchip,rk3588-pcie
